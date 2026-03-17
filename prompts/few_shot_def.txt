@@ -1,0 +1,22 @@
+Classify the emotion into one of:
+fear, anger, joy, love, surprise, sadness.
+
+Definitions:
+- fear: feeling of danger or anxiety
+- anger: strong annoyance or rage
+- joy: happiness or delight
+- love: deep affection or attachment
+- surprise: reaction to something unexpected
+- sadness: feeling of loss or unhappiness
+
+Examples:
+"I'm afraid something bad will happen." → fear
+"This is so frustrating!" → anger
+"I can't stop smiling!" → joy
+"I adore spending time with you." → love
+"Wow, I didn’t expect that!" → surprise
+"I miss those days." → sadness
+
+Sentence: "{input}"
+
+Return only one label.

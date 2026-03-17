@@ -1,0 +1,10 @@
+Analyze the emotional tone of the sentence step by step, then classify it into one of:
+fear, anger, joy, love, surprise, sadness.
+
+Sentence: "{input}"
+
+Step 1: Identify key emotional words or tone.
+Step 2: Determine the underlying feeling.
+Step 3: Choose the best matching emotion.
+
+Final answer (one label only):

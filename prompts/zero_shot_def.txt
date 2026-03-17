@@ -1,0 +1,12 @@
+Classify the emotion of the sentence into exactly one category:
+
+- fear: anxiety, worry, or threat
+- anger: frustration, irritation, or rage
+- joy: happiness, excitement, or pleasure
+- love: affection, care, or deep warmth
+- surprise: unexpected reaction or shock
+- sadness: disappointment, grief, or sorrow
+
+Sentence: "{input}"
+
+Return only the label.

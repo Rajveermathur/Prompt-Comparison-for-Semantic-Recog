@@ -1,0 +1,6 @@
+Classify the emotion of the following sentence into exactly one of these categories:
+fear, anger, joy, love, surprise, sadness.
+
+Sentence: "{input}"
+
+Return only the label.

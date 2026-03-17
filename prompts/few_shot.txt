@@ -1,0 +1,13 @@
+Classify the emotion of each sentence into one of:
+fear, anger, joy, love, surprise, sadness.
+
+Examples:
+"I'm scared to go alone." → fear
+"Why would you do that!" → anger
+"This is the best day ever!" → joy
+"I really care about you." → love
+"I didn't see that coming!" → surprise
+"I feel so empty inside." → sadness
+
+Now classify:
+"{input}" →
